@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Breed Prediction | Cattle AI</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+      {
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,mr,gu,kn,ta,te,bn',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      },
+      'google_translate_element'
+    );
+  }
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </head>
+  <body data-page="prediction" data-mode="breed">
+    <div class="site-loader" id="pageLoader" aria-hidden="true">
+      <div class="loader-core"></div>
+      <p>Loading Breed Module...</p>
+    </div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">Cattle AI</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-panel" id="navPanel">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="prediction.html">Breed Prediction</a></li>
+            <li><a href="disease-prediction.html">Disease Detection</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <div id="google_translate_element"></div>
+          </ul>
+          <div class="nav-actions">
+            <input type="search" class="search-input" placeholder="Search breed prediction" aria-label="Search" />
+            <button class="back-button" type="button" onclick="goBackHome()">← Back</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-shell container">
+      <div class="mode-switch-bar">
+        <a class="mode-tab active" href="prediction.html">🐄 Cattle Breed Identification</a>
+        <a class="mode-tab disease-accent" href="disease-prediction.html">🩺 Cattle Disease Detection</a>
+      </div>
+
+      <div class="section-heading page-header">
+        <span class="section-tag">Breed Prediction Modes</span>
+        <h1>Select your input source for Breed Identification</h1>
+      </div>
+
+      <section class="prediction-grid horizontal-grid">
+        <a class="action-card glass-panel" href="image-prediction.html">
+          <h2>Upload Image</h2>
+          <p>Select a cattle image to predict its breed, inspect full breed details, and view live model analysis graphs.</p>
+          <span class="secondary-button">Go to Image Prediction</span>
+        </a>
+
+        <a class="action-card glass-panel" href="video-prediction.html">
+          <h2>Upload Video</h2>
+          <p>Upload a cattle video clip, sample frames automatically, and get aggregated breed prediction + breed info.</p>
+          <span class="secondary-button">Go to Video Prediction</span>
+        </a>
+
+        <a class="action-card glass-panel" href="camera-capture.html">
+          <h2>Capture Image (Camera)</h2>
+          <p>Use your phone or laptop camera to capture a live cattle photo and identify the breed instantly.</p>
+          <span class="secondary-button">Go to Camera Prediction</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-layout">
+        <p>This website is designed by students of MIT AOE, Alandi as part of final year project.</p>
+        <a href="contact.html" class="footer-link">Project Contact</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Breed Prediction — Video | Cattle AI</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+      {
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,mr,gu,kn,ta,te,bn',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      },
+      'google_translate_element'
+    );
+  }
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </head>
+  <body data-page="video" data-mode="breed">
+    <div class="site-loader" id="pageLoader" aria-hidden="true">
+      <div class="loader-core"></div>
+      <p>Scanning Breed...</p>
+    </div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">Cattle AI</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-panel" id="navPanel">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="prediction.html">Breed Prediction</a></li>
+            <li><a href="disease-prediction.html">Disease Detection</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <div id="google_translate_element"></div>
+          </ul>
+          <div class="nav-actions">
+            <input type="search" class="search-input" placeholder="Search video tools" aria-label="Search" />
+            <button class="back-button" type="button" onclick="goBackHome()">← Back</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-shell container">
+      <div class="mode-switch-bar">
+        <a class="mode-tab active" href="video-prediction.html">🐄 Breed Video</a>
+        <a class="mode-tab disease-accent " href="disease-video.html">🩺 Disease Video</a>
+      </div>
+      <div class="section-heading page-header">
+        <span class="section-tag">Breed Prediction · Video</span>
+        <h1>Analyze a cattle video for breed</h1>
+      </div>
+
+      <section class="tool-layout glass-panel">
+        <div class="tool-actions">
+          <label class="primary-button file-label">
+            Upload Video
+            <input type="file" id="videoUpload" accept="video/*" hidden />
+          </label>
+          <button class="secondary-button button-element" id="extractFrameBtn" type="button">Extract Frame</button>
+          <button class="secondary-button button-element" id="predictVideoBtn" type="button">Predict</button>
+        </div>
+
+        <div class="media-grid">
+          <div class="preview-box">
+            <video id="videoPreview" controls playsinline></video>
+            <p class="placeholder-text" id="videoPlaceholder">Video preview will appear here.</p>
+          </div>
+          <div class="preview-box">
+            <canvas id="frameCanvas"></canvas>
+            <p class="placeholder-text" id="framePlaceholder">Extracted frame will appear here.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 1. Prediction Result Card -->
+      <section class="result-card glass-panel" id="videoResult">
+        <div class="result-header-row">
+          <h2>Breed Name</h2>
+          <span class="result-badge">Breed Model (MobileNetV2)</span>
+        </div>
+        <p class="result-breed" id="videoBreed">-</p>
+        <p class="result-accuracy">Accuracy / Confidence: <span id="videoAccuracy">-</span></p>
+        <div class="top3-wrap" id="videoTop3"></div>
+        <p class="result-note" id="videoNote">Upload media and click Predict to generate results and detailed cattle information.</p>
+      </section>
+
+      <!-- 2. Detailed Cattle / Disease Information Card (Below Result Card) -->
+      <section class="entity-info-panel" id="entityInfoPanel" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-layout">
+        <p>This website is designed by students of MIT AOE, Alandi as part of final year project.</p>
+        <a href="contact.html" class="footer-link">Project Contact</a>
+      </div>
+    </footer>
+    <script src="breeds-data.js"></script>
+    <script src="diseases-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

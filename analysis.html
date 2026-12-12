@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analysis | Cattle AI</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+      {
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,mr,gu,kn,ta,te,bn',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      },
+      'google_translate_element'
+    );
+  }
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </head>
+  <body data-page="analysis">
+    <div class="site-loader" id="pageLoader" aria-hidden="true">
+      <div class="loader-core"></div>
+      <p>Loading Analysis...</p>
+    </div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">Cattle AI</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-panel" id="navPanel">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="prediction.html">Breed Prediction</a></li>
+            <li><a href="disease-prediction.html">Disease Detection</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <div id="google_translate_element"></div>
+          </ul>
+          <div class="nav-actions">
+            <input type="search" class="search-input" placeholder="Search analysis" aria-label="Search" />
+            <button class="back-button" type="button" onclick="goBackHome()">← Back</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-shell container">
+      <div class="section-heading page-header">
+        <span class="section-tag">Model Analysis</span>
+        <h1>Performance Graphs &amp; Dataset Split</h1>
+      </div>
+
+      <div class="mode-switch-bar">
+        <button class="mode-tab active" id="tabBreedMetrics" type="button">🐄 Breed Model (50 Classes)</button>
+        <button class="mode-tab disease-accent" id="tabDiseaseMetrics" type="button">🩺 Disease Model (CowHealth-6K)</button>
+      </div>
+
+      <section class="split-summary-grid" id="datasetSplitSummary"></section>
+
+      <section class="graph-grid" id="analysisGraphGrid"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-layout">
+        <p>This website is designed by students of MIT AOE, Alandi as part of final year project.</p>
+        <a href="contact.html" class="footer-link">Project Contact</a>
+      </div>
+    </footer>
+    <script src="charts.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

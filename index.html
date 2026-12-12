@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI-Based Cattle Breed &amp; Disease Identification System</title>
+    <meta name="description" content="AI-Based Cattle Breed Identification and Disease Detection System using MobileNetV2 and YOLOv8." />
+    <link rel="stylesheet" href="style.css" />
+    <script type="text/javascript">
+  function googleTranslateElementInit() {
+    new google.translate.TranslateElement(
+      {
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,mr,gu,kn,ta,te,bn',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      },
+      'google_translate_element'
+    );
+  }
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </head>
+  <body data-page="home">
+    <div class="site-loader" id="pageLoader" aria-hidden="true">
+      <div class="loader-core"></div>
+      <p>Loading Cattle AI...</p>
+    </div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a class="logo" href="index.html">Cattle AI</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-panel" id="navPanel">
+          <ul class="nav-links">
+            <li><a class="active" href="index.html">Home</a></li>
+            <li><a href="prediction.html">Breed Prediction</a></li>
+            <li><a href="disease-prediction.html">Disease Detection</a></li>
+            <li><a href="information.html">Information</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <div id="google_translate_element"></div>
+          </ul>
+          <div class="nav-actions">
+            <input type="search" class="search-input" placeholder="Search section" aria-label="Search" />
+            <button class="back-button" type="button" onclick="goBackHome()">← Back</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">Final Year Engineering Project</span>
+            <h1>AI-Based Cattle Breed &amp; Disease Identification</h1>
+            <p class="hero-text">Upload an image, upload a video, or capture live with your mobile camera for instant breed classification (50 breeds) and health screening (4 conditions).</p>
+            <div class="hero-cta-group">
+              <a class="primary-button" href="prediction.html">Breed Prediction</a>
+              <a class="secondary-button" href="disease-prediction.html">Disease Detection</a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card glass-panel">
+              <span class="status-pill">Dual MobileNetV2 + YOLOv8 Ready</span>
+              <h2>Two Specialized Deep Learning Modules</h2>
+              <div class="hero-stats">
+                <article>
+                  <strong>50 Breeds</strong>
+                  <span>Indian cattle identification + full breed profile</span>
+                </article>
+                <article>
+                  <strong>4 Conditions</strong>
+                  <span>Healthy, LSD, Mastitis &amp; FMD screening</span>
+                </article>
+                <article>
+                  <strong>3 Inputs</strong>
+                  <span>Image, Video &amp; Real-Time Mobile Camera</span>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features-section container" id="features">
+        <div class="section-heading">
+          <span class="section-tag">Core Modules</span>
+          <h2>Complete end-to-end cattle intelligence</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card glass-panel">
+            <h3>Breed Identification</h3>
+            <p>Classifies 50 Indian cattle breeds and automatically displays lifespan, weight, A2 milk profile, and body traits.</p>
+          </article>
+          <article class="feature-card glass-panel">
+            <h3>Disease Detection</h3>
+            <p>Screens for Lumpy Skin Disease, Foot-and-Mouth Disease, Mastitis, and Healthy status with immediate veterinary advisories.</p>
+          </article>
+          <article class="feature-card glass-panel">
+            <h3>Live Model Analysis</h3>
+            <p>View Accuracy, Loss, Precision, and Recall graphs directly inside every prediction page and on the Analysis dashboard.</p>
+          </article>
+          <article class="feature-card glass-panel">
+            <h3>Mobile Camera &amp; Video</h3>
+            <p>Supports rear mobile camera capture and multi-frame video sampling for real-world farm usage.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-layout">
+        <p>This website is designed by students of MIT AOE, Alandi as part of final year project.</p>
+        <a href="contact.html" class="footer-link">Project Contact</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
